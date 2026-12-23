@@ -93,7 +93,7 @@ test("order flow keeps required validation, bounded quantity and edit path", () 
 
 test("custom license and deployment output are preserved", () => {
   assert.match(read("LICENSE"), /MITライセンスではありません/);
-  assert.match(read("LICENSE"), /月額2,500円/);
+  assert.match(read("LICENSE"), /本素材は無料で利用できます/);
   assert.equal(JSON.parse(read("vercel.json")).outputDirectory, "dist/client");
   assert.ok(existsSync(new URL("dist/client/LICENSE", root)));
   assert.ok(existsSync(new URL("dist/client/THIRD-PARTY-NOTICES.txt", root)));

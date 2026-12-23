@@ -3,7 +3,7 @@
 final result: passed
 
 ## 比較対象・証拠
-- Source: `/Users/suzukikenichi/Desktop/ryokan.png`（1024×1536px）。コピーは `qa/reference.png`。
+- Source: `ryokan.png`（1024×1536px）。コピーは `qa/reference.png`。
 - Implementation: `http://localhost:4180/`。1024×900 CSS px、devicePixelRatio 1。上下のブラウザー画像をスクロール位置696.5pxで重ね、1024×1596pxの `qa/desktop-full.jpg` に正規化。末尾29pxはデモ注記として意図的に追加。
 - 全体比較 `qa/full-comparison.jpg`。詳細比較 `qa/hero-comparison.jpg`、`qa/cards-comparison.jpg`、`qa/access-footer-comparison.jpg`。左が参考画像、右が実装。静止・モーダルなし。
 - モバイル390×844、320×760。`qa/mobile-390-top.jpg`、`qa/mobile-320.jpg`、`qa/mobile-booking.jpg`。元画像にモバイル仕様はないため、読みやすい再配置を採用。

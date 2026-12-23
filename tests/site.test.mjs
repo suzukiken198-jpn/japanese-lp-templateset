@@ -2,14 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile, access } from 'node:fs/promises';
 
-test('guide uses current catalog and honest commercial terms', async () => {
+test('guide uses current catalog and free registration terms', async () => {
   const html = await readFile('site/dist/index.html', 'utf8');
   const entries = JSON.parse(await readFile('templates.json', 'utf8'));
   assert.equal((html.match(/class="catalog-card"/g) || []).length, entries.length);
   assert.ok(html.includes(`${entries.length}サイト収録中`));
-  assert.ok(html.includes('2,500'));
-  assert.ok(html.includes('noteでのお申し込みは、準備中'));
-  assert.ok(html.includes('新しい商用サイト'));
+  assert.ok(html.includes('https://ai-video-lab-sample.vercel.app/kit/'));
+  assert.ok(html.includes('LINE公式とメルマガの両方'));
+  assert.ok(html.includes('セキュリティ'));
+  assert.ok(!html.includes('2,500'));
+  assert.ok(!html.includes('サブスク'));
   assert.ok(!html.includes('{{'));
   assert.ok(!html.includes('2,000'));
   assert.ok(html.includes('<h2>FAQ</h2>'));

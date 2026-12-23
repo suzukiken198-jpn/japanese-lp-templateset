@@ -1,6 +1,6 @@
 # IKEOJI LIVE
 
-業種別LPテンプレートシリーズの第1弾。公開ソース・独自商用ライセンスです。月額2,500円の有効契約中は、自社・顧客サイトを制作できます。noteでの申込受付は準備中です。
+業種別LPテンプレートシリーズの第1弾。無料の独自ライセンスです。使うには、LINE公式とメルマガの両方への登録が必要です（[登録の案内ページ](https://ai-video-lab-sample.vercel.app/kit/)）。登録した方は、商用サイトの制作・納品・改変・再配布・転売ができます。
 
 シリーズ共通の追加・共同編集先: [japanese-lp-templateset](https://github.com/suzukiken198-jpn/japanese-lp-templateset)。このリポジトリはライブLP単体版です。
 
@@ -57,4 +57,4 @@ Vercelのプロジェクト名と公開URLは `ikeozi-live`、このGitHubリポ
 npm run package:template
 ```
 
-`releases/` にソース・写真・公開用ファイル・ガイド・ライセンスを含むZIPを生成します。ZIP作成には `zip` コマンドが必要です。契約中に制作済みのサイトは解約後も運用・保守できます。新しい商用サイトの制作には再契約が必要です。詳しくは [LICENSE](LICENSE) を確認してください。
+`releases/` にソース・写真・公開用ファイル・ガイド・ライセンスを含むZIPを生成します。ZIP作成には `zip` コマンドが必要です。詳しくは [LICENSE](LICENSE) を確認してください。

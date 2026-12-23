@@ -2,7 +2,7 @@
 
 ## Source and target
 
-- Source: `/Users/suzukikenichi/Desktop/クリニック.jpg`, 640×1773 pixels, no browser frame.
+- Source: `クリニック.jpg`, 640×1773 pixels, no browser frame.
 - Local target: `http://127.0.0.1:4181/`, 640 CSS px wide desktop layout. CUA viewport tiles 640×900 captured at scrollY 0, 670.5, 922 and assembled at actual scroll offsets. No density scaling (1 output pixel per CSS px).
 - State: default page, FAQs closed, dialogs closed, all 16 raster assets loaded.
 - Full comparison: `qa/comparison-full-v1.png`.

@@ -1,6 +1,6 @@
 # デイサービスLP デザインQA
 
-source visual truth: `/Users/suzukikenichi/Desktop/デイサービス.png`
+source visual truth: `デイサービス.png`
 implementation: `http://localhost:4183/`（`day-service-template` のローカルプレビュー）
 viewport: 1280 × 720 CSS px（デスクトップ）
 state: 初期表示。問い合わせモーダルは開閉確認済み。

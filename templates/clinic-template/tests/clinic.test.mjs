@@ -38,5 +38,5 @@ test('fictional clinic, map and physician are identified as samples',()=>{
 });
 test('production output and license notices are included',()=>{
   for(const path of ['dist/client/index.html','dist/client/LICENSE','dist/client/THIRD-PARTY-NOTICES.txt','dist/server/index.js','dist/.openai/hosting.json']) assert.ok(existsSync(new URL(path,root)),path);
-  assert.match(readFileSync(new URL('LICENSE',root),'utf8'),/2,500|2500|２５００/);
+  assert.match(readFileSync(new URL('LICENSE',root),'utf8'),/LINE公式アカウント/);
 });

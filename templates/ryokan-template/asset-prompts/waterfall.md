@@ -1,7 +1,7 @@
 Use case: photorealistic-natural
 Asset type: Japanese ryokan landing-page sightseeing thumbnail.
 Primary request: Generate ONE original square 1024x1024 photoreal photograph of a white cascading waterfall in a narrow rocky ravine surrounded by dense fresh green Japanese forest, with a clear turquoise pool at the bottom.
-Input image: /Users/suzukikenichi/Desktop/ryokan.png is a visual reference only. Match the sightseeing waterfall photograph at x710 y1208 w88 h90, its lush greenery, cool clear water and tranquil photographic atmosphere. Do not reproduce the screenshot or page elements.
+Input image: ryokan.png is a visual reference only. Match the sightseeing waterfall photograph at x710 y1208 w88 h90, its lush greenery, cool clear water and tranquil photographic atmosphere. Do not reproduce the screenshot or page elements.
 Scene/backdrop: a secluded Japanese forest ravine, dark naturally weathered rock walls, moss and dense leafy fresh green trees arching around the waterfall.
 Subject: a bright white waterfall cascading down irregular rock shelves into a clear turquoise pool, natural flowing water and gentle ripples.
 Composition/framing: square 1024x1024, waterfall clearly visible near the center, rocky ravine framing both sides, lush canopy above and the pool across the lower portion. Strong readable waterfall silhouette for a small approximately 88x90 sightseeing thumbnail.

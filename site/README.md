@@ -7,6 +7,6 @@
 - ビルド: リポジトリのルートで `npm run build:site`。
 - ローカル確認: `npm run dev:site`。ブラウザで `http://localhost:4175/`。
 - Vercel: リポジトリのルートを選択。`vercel.json` の設定で `site/dist` を公開します。
-- note: 申込案内は現在準備中。受付開始時は `docs/SUBSCRIPTION.md` と案内LPの準備中表示・リンクを更新し、料金・販売条件の整合性を確認してください。
+- 登録案内: 無料利用の条件（LINE公式とメルマガの登録）は `docs/REGISTER.md` と `LICENSE` に記載。案内ページのURLを変えるときは、LICENSE（各テンプレート内も同じ文面）・README・案内LP・テストを一緒に更新してください。
 
 申し込み・決済・会員管理・追跡機能は含みません。フォームはありません。収録画像をデザインイメージとして再利用しています。

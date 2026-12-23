@@ -1,9 +1,9 @@
 # voice-man
 
 - Generator: built-in image_gen
-- Source image: /Users/suzukikenichi/.codex/generated_images/01a099b7-0638-7961-9d44-7d0ae47b74a1/exec-72bab429-addf-4d38-99ef-2d995361c85f.png
-- Output image: /Users/suzukikenichi/Documents/Codex/LPテスt/home-care-template/public/assets/voice-man.png
-- Reference image: /Users/suzukikenichi/Desktop/訪問介護.png
+- Source image: exec-72bab429-addf-4d38-99ef-2d995361c85f.png
+- Output image: voice-man.png
+- Reference image: 訪問介護.png
 - Reference crop: x=312, y=1042, width=68, height=68 (full reference 854 x 1842)
 - Requested dimensions: 1024 x 1024
 - Actual generated dimensions: 1254 x 1254. The built-in generator returned a larger square image despite the exact size request. Original preserved without resizing in accordance with the original-copy requirement.
@@ -14,7 +14,7 @@
 ```text
 Use case: photorealistic-natural
 Asset type: One standalone square testimonial portrait photograph for a Japanese home-care landing page, testimonial 2.
-Input images: Image 1 (/Users/suzukikenichi/Desktop/訪問介護.png) is a visual reference only. The full reference is 854 x 1842 pixels. Refer specifically to the elderly man's testimonial portrait at x=312, y=1042, width=68, height=68, matching its natural, clean and friendly photographic style. Do not reproduce the webpage or its circular portrait mask.
+Input images: Image 1 (訪問介護.png) is a visual reference only. The full reference is 854 x 1842 pixels. Refer specifically to the elderly man's testimonial portrait at x=312, y=1042, width=68, height=68, matching its natural, clean and friendly photographic style. Do not reproduce the webpage or its circular portrait mask.
 Primary request: Generate exactly one 1024 x 1024 pixel square photograph of a Japanese man in his seventies with short white hair and a bright, warm smile. He wears a light beige cardigan over a white shirt and faces the camera directly in a front-facing bust-up portrait.
 Scene/backdrop: A simple, bright, very light gray background, softly lit and unobtrusive.
 Subject: Exactly one elderly Japanese man, realistic facial features, authentic age lines and natural skin texture, short white hair, relaxed shoulders and a friendly open expression.

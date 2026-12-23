@@ -1,6 +1,6 @@
 # Design QA — やすらぎ整体院
 
-source visual truth path: `/Users/suzukikenichi/Desktop/整体.png` and the live series reference `https://japanese-lp-templateset.vercel.app/`
+source visual truth path: `整体.png` and the live series reference `https://japanese-lp-templateset.vercel.app/`
 implementation screenshot path: browser-rendered capture at `http://localhost:4173/` (Codex Desktop in-app browser)
 viewport: 1280 x 720 CSS px for the desktop capture; responsive mobile rules reviewed at the 680px breakpoint
 source and implementation pixel dimensions: source 815 x 2048 px; implementation browser capture 1280 x 720 px; density normalization not required for the implementation capture

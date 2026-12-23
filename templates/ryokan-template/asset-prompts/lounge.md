@@ -1,7 +1,7 @@
 Use case: photorealistic-natural
 Asset type: Japanese ryokan landing-page lounge feature photograph, displayed at 256x185 pixels.
 Primary request: Generate ONE original landscape 1024x740 photograph of an upscale warm Japanese ryokan lounge.
-Input image: /Users/suzukikenichi/Desktop/ryokan.png is a visual reference only. Match the lounge photograph at region x770 y575 w254 h185 in composition, warm lighting, materials, and mountain palette. Do not reuse or reproduce the screenshot.
+Input image: ryokan.png is a visual reference only. Match the lounge photograph at region x770 y575 w254 h185 in composition, warm lighting, materials, and mountain palette. Do not reuse or reproduce the screenshot.
 Scene/backdrop: an intimate elegant Japanese inn lounge with dark natural wood posts, ceiling details and floor, warm plaster walls, a large rear window showing layered blue mountains and deep forest at twilight, and a warmly illuminated reception area at the right.
 Subject: comfortable upholstered armchairs in muted cream and dark brown, arranged around low dark wood tables, inviting quiet seating groups with realistic furniture proportions.
 Style/medium: photoreal architectural hospitality editorial photography, authentic tactile wood grain and woven upholstery, natural perspective and straight verticals.
